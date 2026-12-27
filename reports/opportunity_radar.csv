@@ -1,0 +1,16 @@
+rank,title,org,category,location,deadline,days_left,amount_label,fit_score,why
+1,Women in STEM Scholarship,Sample Foundation,scholarship,Remote,2027-02-01,35,₹2L sample award,92.8,2/2 skills match · remote · women-focused · 35 days left
+2,Masters Research Fellowship,Sample Institute,fellowship,Bengaluru,2027-01-31,34,₹50k/mo sample,89.0,3/3 skills match · Bengaluru · 34 days left
+3,"Research Grant, Small Teams",Sample Science Fund,grant,Remote,2027-03-10,72,₹4L sample grant,88.5,3/3 skills match · remote · 72 days left
+4,"Data Analyst, Early Careers",Sample Fintech Co,job,Bengaluru,2027-01-18,21,₹12 LPA sample CTC,88.0,3/3 skills match · Bengaluru · 21 days left
+5,Customer Success Associate,Sample SaaS Co,job,Bengaluru,2027-01-24,27,₹8 LPA sample CTC,87.3,2/2 skills match · Bengaluru · 27 days left
+6,Scholarship: Rural Women,Sample Rural Trust,scholarship,Remote,2027-02-22,56,₹75k sample award,86.5,1/1 skills match · remote · women-focused · 56 days left
+7,Data Entry to Analyst Bridge,Sample BPO,job,Remote,2027-01-14,17,₹4.2 LPA sample CTC,85.8,2/2 skills match · remote · 17 days left
+8,Founder Grant for Women,Sample Impact Fund,grant,Remote,2027-03-01,63,₹5L sample grant,84.7,2/3 skills match · remote · women-focused · 63 days left
+9,Fellowship: Public Policy,Sample Policy Institute,fellowship,Delhi,2027-03-05,67,₹40k/mo sample,80.3,2/2 skills match · Delhi · 67 days left
+10,Young Leaders Fellowship,Sample Policy Org,fellowship,Delhi,2027-02-15,49,₹30k/mo sample,80.0,3/3 skills match · Delhi · 49 days left
+11,Scholarship: First-Gen Students,Sample Trust,scholarship,Remote,2027-02-10,44,₹1L sample award,79.5,1/1 skills match · remote · 44 days left
+12,Power BI Freelance Dashboard,Sample Agency,gig,Remote,2027-01-14,17,₹75k sample project,79.3,3/3 skills match · remote · 17 days left
+13,Remote Data Annotation Lead,Sample AI Co,gig,Remote,2027-01-09,12,₹80k/mo sample,78.0,3/3 skills match · remote · 12 days left
+14,Business Analyst Associate,Sample HealthTech,job,Hyderabad,2027-01-25,28,₹10 LPA sample CTC,78.0,3/3 skills match · Hyderabad · 28 days left
+15,Operations Analyst,Sample Logistics Co,job,Hyderabad,2027-02-03,37,₹8.5 LPA sample CTC,78.0,3/3 skills match · Hyderabad · 37 days left

@@ -1,0 +1,37 @@
+title,pathway_type,est_monthly_low_inr,est_monthly_high_inr,effort_hours_month,min_education_level,women_focus,is_remote,first_step,pathway_id,is_sample
+Weekend SQL tutoring,gig,12000,30000,24,3,0,1,List one free demo class today,PATH001,1
+Power BI dashboard freelance,gig,20000,75000,30,3,0,1,Publish one sample dashboard,PATH002,1
+Excel automation for shops,gig,8000,40000,20,2,0,1,Offer one shop a free sheet fix,PATH003,1
+Scholarship application sprint,scholarship,5000,25000,8,2,1,1,Shortlist 5 scholarships this week,PATH004,1
+Government scheme check,scheme,1000,6000,3,1,1,1,Check eligibility on official portal,PATH005,1
+Unused subscription audit,saving,500,3000,2,1,0,1,List every auto-debit today,PATH006,1
+Refund & cashback recovery,refund,500,5000,4,1,0,1,Check failed payments and refunds,PATH007,1
+Sell unused items,selling,2000,15000,6,1,0,1,Photograph 10 items this weekend,PATH008,1
+Short-form video editing,gig,15000,60000,40,2,0,1,Edit 3 sample reels for creators,PATH009,1
+Content writing retainers,gig,10000,45000,35,2,0,1,Pitch 10 founders with 2 samples,PATH010,1
+Python automation gigs,gig,20000,90000,35,3,0,1,Ship one automation demo publicly,PATH011,1
+Data annotation & AI training,gig,15000,60000,60,3,0,1,"Apply to 3 platforms, no fees",PATH012,1
+Home food pre-orders,selling,8000,35000,45,1,1,0,Take 10 pre-orders in your building,PATH013,1
+Tailoring alterations,gig,6000,25000,40,1,1,0,Price card + WhatsApp catalogue,PATH014,1
+Spoken English batches,gig,8000,28000,30,2,0,1,Run one free speaking circle,PATH015,1
+Bookkeeping retainers,gig,10000,32000,35,2,0,1,Offer monthly sheet to 5 shops,PATH016,1
+Anchoring local events,gig,5000,50000,12,2,0,0,Send a 60-second anchor reel,PATH017,1
+Grant writing support,gig,15000,60000,30,3,0,1,Rewrite one NGO concept note free,PATH018,1
+Design sprints for startups,gig,20000,90000,40,2,0,1,Redesign one landing page publicly,PATH019,1
+Statistics exam coaching,gig,10000,35000,28,3,0,1,Post a 7-day revision plan,PATH020,1
+Resume & LinkedIn makeovers,gig,6000,30000,20,2,0,1,Do 3 free makeovers for testimonials,PATH021,1
+Social media for local brands,gig,12000,50000,40,2,0,1,Audit 5 local brand pages free,PATH022,1
+Research assistance,gig,15000,50000,40,4,0,1,Email 10 labs with one-page proof,PATH023,1
+Translation Hindi-English,gig,8000,30000,35,2,0,1,Translate 3 public posts as samples,PATH024,1
+Voice-over micro gigs,gig,5000,25000,18,2,0,1,Record a 30-second voice reel,PATH025,1
+Notion/ops setup for teams,gig,12000,45000,25,2,0,1,Build one public ops template,PATH026,1
+Competition prize pipeline,gig,0,40000,20,2,0,1,Enter one competition every month,PATH027,1
+Bank fee & interest audit,saving,300,2500,2,1,0,1,Compare account fees and interest,PATH028,1
+Hostel/roommate cost split,saving,2000,8000,3,1,0,0,Renegotiate one fixed cost,PATH029,1
+Digital product: templates,selling,2000,30000,15,2,0,1,Publish one useful template,PATH030,1
+Digital product: study notes,selling,1500,20000,12,2,0,1,Package your best notes,PATH031,1
+Affiliate-free referral audits,gig,3000,15000,10,2,0,1,Audit friends' subscriptions ethically,PATH032,1
+Women founder micro-grants,scholarship,5000,30000,10,2,1,1,Apply to 2 micro-grants monthly,PATH033,1
+Fellowship stipend pipeline,scholarship,10000,50000,12,3,0,1,Track 10 fellowships with deadlines,PATH034,1
+Campus ambassador stipends,gig,5000,20000,16,2,0,1,Apply to 5 ambassador programs,PATH035,1
+Local business WhatsApp setup,gig,8000,35000,25,1,0,0,Set up catalogue for one shop free,PATH036,1

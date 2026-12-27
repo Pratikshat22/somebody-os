@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOMEBODY OS — Nobody today. Somebody in motion.</title>
+<meta name="description" content="AI chief of staff for nobodies becoming somebodies: hidden money map, opportunity radar, 30-day missions, proof score.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0b0714;color:#f5f0ff}
+header{padding:64px 6vw 36px;background:radial-gradient(900px 440px at 12% 0%,#5b21b6,transparent),radial-gradient(720px 400px at 92% 8%,#be185d,transparent)}
+.eyebrow{letter-spacing:.22em;color:#fbbf24;font-weight:700}
+h1{font-size:clamp(42px,7vw,84px);line-height:.95;margin:14px 0}h1 em{color:#fbbf24;font-style:normal}
+.sub{max-width:780px;color:#ddd6fe;font-size:20px;line-height:1.55}
+main{padding:8px 6vw 70px}.card{background:#17102b;border:1px solid #33235e;border-radius:22px;padding:26px;margin:24px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+label{display:block;color:#c4b5fd;font-size:14px;margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px;border-radius:12px;border:1px solid #4c1d95;background:#0f0a1f;color:#fff;font-size:16px}
+button{cursor:pointer;border:0;border-radius:99px;padding:14px 26px;font-weight:800;font-size:16px}
+.primary{background:linear-gradient(90deg,#8b5cf6,#ec4899);color:#fff;width:100%;margin-top:20px;font-size:19px}
+.chip{background:#2b1d52;color:#e9d5ff;padding:10px 18px;margin:0 8px 10px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.kpi{background:#17102b;border:1px solid #33235e;border-radius:20px;padding:22px}.kpi b{font-size:32px;display:block}.kpi span{color:#c4b5fd}
+table{width:100%;border-collapse:collapse}td,th{padding:12px 10px;border-bottom:1px solid #2b1d52;text-align:left;vertical-align:top}
+small{color:#a78bfa}.bar-row{display:grid;grid-template-columns:95px 1fr 42px;gap:12px;align-items:center;margin:10px 0}
+.bar{height:12px;background:#2b1d52;border-radius:99px}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#8b5cf6,#ec4899,#f59e0b)}
+.mission{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid #2b1d52}
+.mission input{width:auto;margin-top:4px;transform:scale(1.4)}
+.tag{background:#4c1d95;padding:2px 10px;border-radius:99px;font-size:11px;text-transform:uppercase;white-space:nowrap}
+.note{color:#c4b5fd;line-height:1.65}.hidden{display:none}h2{font-size:30px}
+@media(max-width:700px){td:nth-child(3),th:nth-child(3){display:none}}
+</style></head><body>
+<header>
+<p class="eyebrow">✦ SOMEBODY OS · AI CHIEF OF STAFF</p>
+<h1>Nobody today.<br><em>Somebody in motion.</em></h1>
+<p class="sub">Rich people buy staff, network and access. You get an OS:
+hidden money, opportunity radar, daily missions and proof — built for
+students, women and everyone starting without connections.</p>
+</header>
+<main>
+<section class="card">
+<h2>Start with a sample life, or enter yours</h2>
+<div id="samples"></div>
+<form id="profile-form">
+<div class="grid">
+<div><label>Name</label><input id="name" value="Meera" required></div>
+<div><label>Age</label><input id="age" type="number" value="21" min="14" max="80" required></div>
+<div><label>Gender</label><select id="gender"><option>female</option><option>male</option><option>other</option></select></div>
+<div><label>Location</label><input id="location" value="Bengaluru" required></div>
+<div><label>Education</label><input id="education" value="MSc Physics (pursuing)" required></div>
+<div><label>Education level</label><select id="education_level">
+<option value="1">School</option><option value="2">Diploma / 12th+</option>
+<option value="3">Bachelor's</option><option value="4">Master's</option>
+<option value="5" selected>Postgraduate / research</option></select></div>
+<div><label>Skills (comma separated)</label><input id="skills" value="python, sql, power bi, excel, research, writing, communication" required></div>
+<div><label>Income goal ₹/month</label><input id="goal" type="number" value="100000" required></div>
+<div><label>Current income ₹/month</label><input id="current" type="number" value="0"></div>
+<div><label>Hours you can give daily</label><input id="hours" type="number" value="3" step="0.5"></div>
+<div><label>Projects shipped</label><input id="projects" type="number" value="3"></div>
+<div><label>People who know your work</label><input id="network" type="number" value="40"></div>
+<div><label>Events / rooms entered</label><input id="events" type="number" value="2"></div>
+</div>
+<div style="margin-top:16px"><label>Your dream, in one line</label>
+<textarea id="dream" rows="2">Build a company and put women on global stages</textarea></div>
+<button class="primary" type="submit">Build my Somebody OS →</button>
+<p class="note">Private by design: everything runs in your browser.
+Nothing is uploaded. Seed opportunities are sample data demonstrating the
+matching engine; amounts are labelled estimates, never guaranteed income.</p>
+</form>
+</section>
+<section id="results" class="hidden"></section>
+</main>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script>
+var $ = function(id){return document.getElementById(id)};
+function inr(x){x=+x||0;return x>=100000?"₹"+(x/100000).toFixed(1)+"L":x>=1000?"₹"+Math.round(x/1000)+"k":"₹"+Math.round(x)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+Object.keys(window.SOMEBODY_DATA.profiles).forEach(function(k){
+  var p=window.SOMEBODY_DATA.profiles[k],b=document.createElement("button");
+  b.className="chip";b.type="button";b.textContent=p.name+" · "+p.location;
+  b.onclick=function(){fill(p);run()};$("samples").appendChild(b);
+});
+function fill(p){
+  $("name").value=p.name;$("age").value=p.age;$("gender").value=p.gender;
+  $("location").value=p.location;$("education").value=p.education;
+  $("education_level").value=p.education_level;$("skills").value=p.skills.join(", ");
+  $("goal").value=p.income_goal_monthly_inr;$("current").value=p.current_income_monthly_inr;
+  $("hours").value=p.hours_per_day;$("dream").value=p.dream;
+  $("projects").value=p.projects_count;$("network").value=p.network_count;$("events").value=p.events_count;
+}
+function profile(){return{name:$("name").value,age:+$("age").value,gender:$("gender").value,
+  location:$("location").value,education:$("education").value,
+  education_level:+$("education_level").value,skills:$("skills").value.split(","),
+  income_goal_monthly_inr:+$("goal").value,current_income_monthly_inr:+$("current").value,
+  hours_per_day:+$("hours").value,dream:$("dream").value,
+  projects_count:+$("projects").value,network_count:+$("network").value,
+  events_count:+$("events").value}}
+function run(){
+  var plan=window.SomebodyEngine.run(window.SOMEBODY_DATA,profile());
+  var proof=plan.proof,rng=plan.hidden_money_range_top5;
+  var done=JSON.parse(localStorage.getItem("somebody-done")||"{}");
+  var bars=Object.keys(proof.pillars).map(function(k){
+    return '<div class="bar-row"><span>'+k+'</span><div class="bar"><i style="width:'+
+      proof.pillars[k]+'%"></i></div><b>'+proof.pillars[k]+'</b></div>'}).join("");
+  var money=plan.hidden_money_map.slice(0,8).map(function(m,i){
+    return "<tr><td>"+(i+1)+"</td><td><b>"+esc(m.title)+"</b><br><small>First step: "+
+      esc(m.first_step)+"</small></td><td>"+m.pathway_type+"</td><td>"+
+      inr(m.est_monthly_low_inr)+"–"+inr(m.est_monthly_high_inr)+"/mo</td><td>"+
+      inr(m.est_per_hour)+"/hr</td><td>"+m.pathway_score+"</td></tr>"}).join("");
+  var radar=plan.opportunity_radar.slice(0,10).map(function(r,i){
+    return "<tr><td>"+(i+1)+"</td><td><b>"+esc(r.title)+"</b><br><small>"+esc(r.org)+
+      " · "+r.skills_matched+"/"+r.skills.length+" skills · "+
+      (r.is_remote?"remote":esc(r.location))+"</small></td><td>"+r.category+
+      "</td><td>"+r.deadline+"</td><td>"+esc(r.amount_label)+"</td><td><b>"+
+      r.fit_score+"</b></td></tr>"}).join("");
+  var missions=plan.thirty_day_plan.map(function(m){
+    return '<div class="mission"><input type="checkbox" data-day="'+m.day+'" '+
+      (done[m.day]?"checked":"")+'><div><b>Day '+m.day+'</b> <span class="tag">'+
+      m.pillar+'</span> <b>'+esc(m.title)+'</b><br><small>'+esc(m.detail)+
+      " · "+m.minutes+" min</small></div></div>"}).join("");
+  var future=plan.future_self.map(function(s){
+    return "<tr><td>"+s.scenario+"</td>"+s.rows.map(function(r){
+      return "<td>"+inr(r.monthly_income_inr)+"/mo · proof "+r.proof_score+"</td>"
+    }).join("")+"</tr>"}).join("");
+  $("results").innerHTML=
+    '<div class="kpis"><div class="kpi"><b>'+proof.total+'/100</b><span>Proof score · '+
+    proof.level+'</span></div><div class="kpi"><b>'+inr(rng.low)+"–"+inr(rng.high)+
+    '</b><span>Hidden money top-5 sample estimate/mo</span></div>'+
+    '<div class="kpi"><b>'+plan.opportunity_radar.length+'</b><span>Ranked opportunities</span></div>'+
+    '<div class="kpi"><b>30</b><span>Missions · weakest first: '+proof.weakest+"</span></div></div>"+
+    '<section class="card"><h2>Proof Portfolio</h2>'+bars+
+    '<p class="note">Weakest pillar: <b>'+proof.weakest+'</b>. Your plan attacks it first.</p></section>'+
+    '<section class="card"><h2>💸 Hidden Money Map</h2><table><tr><th>#</th><th>Pathway</th><th>Type</th><th>Estimate</th><th>Per hour</th><th>Score</th></tr>'+
+    money+'</table><p class="note">Sample estimates. Pathways overlap; none is guaranteed. A map, not a salary.</p></section>'+
+    '<section class="card"><h2>🛰 Opportunity Radar</h2><table><tr><th>#</th><th>Opportunity</th><th>Type</th><th>Deadline</th><th>Value</th><th>Fit</th></tr>'+
+    radar+"</table></section>"+
+    '<section class="card"><h2>🔥 Your 30-Day Somebody Plan</h2>'+missions+"</section>"+
+    '<section class="card"><h2>🔮 Future Self — Scenarios</h2><table><tr><th>Scenario</th><th>12 mo</th><th>36 mo</th><th>60 mo</th></tr>'+
+    future+'</table><p class="note">Scenario arithmetic with stated assumptions. Not a promise.</p>'+
+    '<button class="chip" id="share">Copy my Somebody card</button></section>';
+  $("results").classList.remove("hidden");
+  document.querySelectorAll("[data-day]").forEach(function(cb){
+    cb.onchange=function(){done[cb.dataset.day]=cb.checked;
+      localStorage.setItem("somebody-done",JSON.stringify(done))}});
+  $("share").onclick=function(){
+    var text="I am nobody at "+profile().age+". Proof score "+proof.total+
+      "/100. 30 missions. Hidden money map "+inr(rng.low)+"–"+inr(rng.high)+
+      "/mo (estimate). Nobody today. Somebody in motion. — SOMEBODY OS";
+    navigator.clipboard&&navigator.clipboard.writeText(text);
+    $("share").textContent="Copied ✓ Post it. Become undeniable."};
+  $("results").scrollIntoView({behavior:"smooth"});
+}
+$("profile-form").onsubmit=function(e){e.preventDefault();run()};
+</script>
+</body></html>

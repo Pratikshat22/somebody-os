@@ -1,0 +1,61 @@
+mission_id,pillar,title,detail,minutes,proof_points,min_day
+MON01,money,List every rupee you can claim,"Scholarships, refunds, schemes, deposits: write them all in one page.",45,4,1
+MON02,money,Apply to one money pathway,Submit the highest-fit application. Done beats perfect.,60,5,3
+MON03,money,Pitch one paid skill,Message 5 people who could pay for your strongest skill.,75,6,5
+MON04,money,Audit your subscriptions,Cancel or pause one leak today.,30,7,7
+MON05,money,Price your first offer,"Write the offer, price, and delivery time in 5 lines.",45,3,9
+MON06,money,Follow up on money owed,One polite follow-up to whoever owes you money or a reply.,60,4,11
+MON07,money,Enter one prize pipeline,"Competition, grant, or hackathon: register today.",75,5,13
+MON08,money,Sell one unused thing,"Photograph, list, and share it.",30,6,15
+MON09,money,Negotiate one cost down,"Rent, fees, tools: ask once, politely, with a reason.",45,7,17
+MON10,money,Send 5 paid-work pitches,"Short, specific, proof attached.",60,3,19
+MON11,money,Apply to one scholarship/grant,Reuse your proof portfolio; tailor the first paragraph.,75,4,21
+MON12,money,Review your money map,"Kill what is not working, double down on what replied.",30,5,23
+PRO01,proof,Publish one proof artifact,"Project, post, dashboard, or write-up. Public proof compounds.",45,4,1
+PRO02,proof,Upgrade your best project README,"Problem, result, screenshot, how to run.",60,5,3
+PRO03,proof,Post your build in public,"What you made, what broke, what you learned.",75,6,5
+PRO04,proof,Turn work into a case study,"Before, after, numbers, lesson.",30,7,7
+PRO05,proof,Record a 60-second demo,Show the thing working. Faces build trust.,45,3,9
+PRO06,proof,Collect one testimonial,Ask someone you helped for two lines.,60,4,11
+PRO07,proof,Ship a tiny useful tool,"One page, one job, real users in mind.",75,5,13
+PRO08,proof,Write your origin story,Nobody to somebody: 300 honest words.,30,6,15
+PRO09,proof,Add metrics to your resume,Every bullet gets a number or gets cut.,45,7,17
+PRO10,proof,Open-source one improvement,A real PR or a public repo update.,60,3,19
+PRO11,proof,Teach one thing publicly,"A thread, reel, or session. Teaching is proof.",75,4,21
+PRO12,proof,Assemble your proof portfolio,"One link that shows money, skill, and access proof.",30,5,23
+NET01,network,Message one person ahead of you,"Specific question, no begging, proof attached.",45,4,1
+NET02,network,Reconnect with one old contact,Share what you are building now.,60,5,3
+NET03,network,Join one serious community,Where your future rooms already gather.,75,6,5
+NET04,network,Help one person for free,"Small, fast, memorable.",30,7,7
+NET05,network,Ask for one introduction,Name the person and why it helps both sides.,45,3,9
+NET06,network,Comment with substance x5,Be visible where decision-makers read.,60,4,11
+NET07,network,Find your accountability partner,"One person, weekly check-in, no excuses.",75,5,13
+NET08,network,Email one professor/mentor,One question their work uniquely answers.,30,6,15
+NET09,network,Share someone else's work,Generosity is network infrastructure.,45,7,17
+NET10,network,Book one 20-minute call,Agenda sent in advance.,60,3,19
+NET11,network,Map your 10-person room,Who must know your name in 12 months?,75,4,21
+NET12,network,Thank three people publicly,Gratitude travels further than requests.,30,5,23
+ACC01,access,Apply to one room you fear,"Summit, fellowship, demo day: apply before you feel ready.",45,4,1
+ACC02,access,Register for one elite event,"Free, funded, ambassador, or volunteer route.",60,5,3
+ACC03,access,Pitch yourself as a speaker,"One talk title, three bullet outcomes.",75,6,5
+ACC04,access,Ask for a backstage role,Volunteer where the important people are.,30,7,7
+ACC05,access,Enter one competition,Prizes are access with a deadline.,45,3,9
+ACC06,access,Apply for one fellowship,Stipend plus room plus signal.,60,4,11
+ACC07,access,Request a press/creator pass,Your content is your credential.,75,5,13
+ACC08,access,Join one founder circle,Online counts. Show up weekly.,30,6,15
+ACC09,access,Visit one campus/company open day,Physical rooms change trajectories.,45,7,17
+ACC10,access,Apply to one ambassador program,"Access often pays in rooms, not cash.",60,3,19
+ACC11,access,Nominate yourself for an award,Nobody nominates nobodies. Do it yourself.,75,4,21
+ACC12,access,Plan your next city room,"Bengaluru, Hyderabad, Delhi, or global: pick the room.",30,5,23
+SKI01,skill,Deep work: core skill 90 min,Phone away. One hard problem.,45,4,1
+SKI02,skill,Learn one money skill,"SQL, sales, editing, writing: pick what pays.",60,5,3
+SKI03,skill,Rebuild a tutorial from scratch,No copying. Prove you understand.,75,6,5
+SKI04,skill,Solve 5 interview questions,"Out loud, timed, recorded.",30,7,7
+SKI05,skill,Read one great operator,Founder letters beat motivational quotes.,45,3,9
+SKI06,skill,Practice your pitch x10,"30 seconds: who, problem, proof, ask.",60,4,11
+SKI07,skill,Learn one AI workflow,Automate one boring hour of your week.,75,5,13
+SKI08,skill,Study one rich person's system,"Staff, network, access: copy the structure.",30,6,15
+SKI09,skill,Write 500 words,Clear writing is clear thinking.,45,7,17
+SKI10,skill,Build one spreadsheet model,"Money, growth, or decisions: model it.",60,3,19
+SKI11,skill,Teach-back session,Explain today's learning to a friend.,75,4,21
+SKI12,skill,Weekly review and reset,"Wins, leaks, next week's three missions.",30,5,23

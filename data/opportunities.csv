@@ -1,0 +1,49 @@
+title,org,category,location,is_remote,deadline,amount_inr,amount_label,min_education_level,min_age,max_age,women_focus,effort_hours,proof_value,access_value,opportunity_id,is_sample
+"Data Analyst, Early Careers",Sample Fintech Co,job,Bengaluru,0,2027-01-18,1200000,₹12 LPA sample CTC,3,20,30,0,6,8,7,OPP001,1
+Business Analyst Associate,Sample HealthTech,job,Hyderabad,0,2027-01-25,1000000,₹10 LPA sample CTC,3,20,32,0,6,7,6,OPP002,1
+Remote Python Intern,Sample AI Startup,gig,Remote,1,2027-01-10,40000,₹40k/mo sample stipend,3,18,30,0,4,9,6,OPP003,1
+Women in STEM Scholarship,Sample Foundation,scholarship,Remote,1,2027-02-01,200000,₹2L sample award,3,17,28,1,5,8,8,OPP004,1
+Masters Research Fellowship,Sample Institute,fellowship,Bengaluru,0,2027-01-31,600000,₹50k/mo sample,5,21,32,0,10,10,9,OPP005,1
+Founder Grant for Women,Sample Impact Fund,grant,Remote,1,2027-03-01,500000,₹5L sample grant,2,18,45,1,12,9,9,OPP006,1
+National Data Hackathon,Sample Tech Fest,competition,Remote,1,2027-01-15,100000,₹1L sample prize,2,16,35,0,16,10,7,OPP007,1
+Startup Summit Ambassador,Sample Summit,event,Bengaluru,0,2027-01-08,0,Access + travel sample,2,18,35,0,3,6,10,OPP008,1
+Content Creator Cohort,Sample Media House,gig,Remote,1,2027-01-20,60000,₹60k/mo sample,2,18,40,1,4,8,8,OPP009,1
+"SQL Tutor, Weekend Batch",Sample EdTech,gig,Remote,1,2027-01-12,25000,₹25k/mo sample,3,19,45,0,2,6,4,OPP010,1
+Power BI Freelance Dashboard,Sample Agency,gig,Remote,1,2027-01-14,75000,₹75k sample project,3,19,45,0,3,9,5,OPP011,1
+Young Leaders Fellowship,Sample Policy Org,fellowship,Delhi,0,2027-02-15,360000,₹30k/mo sample,3,20,30,0,8,8,10,OPP012,1
+AI Product Intern,Sample SaaS Co,job,Remote,1,2027-01-22,60000,₹60k/mo sample stipend,3,19,30,0,5,9,7,OPP013,1
+Design Portfolio Grant,Sample Design Fund,grant,Remote,1,2027-02-20,150000,₹1.5L sample grant,2,18,40,0,6,9,6,OPP014,1
+Anchoring: Tech Conference,Sample Events Co,event,Hyderabad,0,2027-01-28,50000,₹50k sample fee,2,18,45,0,3,7,10,OPP015,1
+"Research Assistant, Physics",Sample University Lab,job,Surathkal,0,2027-01-30,45000,₹45k/mo sample,5,21,35,0,5,9,7,OPP016,1
+Scholarship: First-Gen Students,Sample Trust,scholarship,Remote,1,2027-02-10,100000,₹1L sample award,2,16,28,0,4,7,6,OPP017,1
+Remote Data Annotation Lead,Sample AI Co,gig,Remote,1,2027-01-09,80000,₹80k/mo sample,3,19,45,0,3,6,5,OPP018,1
+Women Founders Demo Day,Sample Accelerator,event,Bengaluru,0,2027-02-05,0,Investor access sample,2,18,50,1,6,9,10,OPP019,1
+Excel Automation Freelance,Sample Ops Agency,gig,Remote,1,2027-01-16,40000,₹40k sample project,2,18,50,0,3,8,4,OPP020,1
+"Campus Ambassador, Fintech",Sample Fintech Co,event,Remote,1,2027-01-11,20000,₹20k/mo sample,2,17,28,0,2,6,7,OPP021,1
+"Graduate Trainee, Analytics",Sample Bank,job,Mumbai,0,2027-02-01,900000,₹9 LPA sample CTC,3,20,28,0,7,7,7,OPP022,1
+"Statistics Tutoring, Online",Sample Tutoring Co,gig,Remote,1,2027-01-13,30000,₹30k/mo sample,3,19,50,0,2,6,4,OPP023,1
+Open Source Fellowship,Sample OSS Fund,fellowship,Remote,1,2027-03-15,240000,₹20k/mo sample,3,18,40,0,8,10,8,OPP024,1
+Business Plan Competition,Sample B-School,competition,Remote,1,2027-01-26,200000,₹2L sample prize,2,17,35,0,10,9,8,OPP025,1
+"Social Media Manager, D2C",Sample D2C Brand,job,Remote,1,2027-01-19,700000,₹7 LPA sample CTC,2,19,40,0,4,7,6,OPP026,1
+"Video Editor, Creator Studio",Sample Studio,gig,Remote,1,2027-01-17,55000,₹55k/mo sample,2,18,40,0,3,8,6,OPP027,1
+Home Baker Marketplace Cohort,Sample Food Platform,gig,Remote,1,2027-02-01,35000,₹35k/mo sample sales,1,18,55,1,4,7,5,OPP028,1
+Tailoring & Boutique Grant,Sample Women Fund,grant,Remote,1,2027-02-25,100000,₹1L sample grant,1,18,55,1,5,7,5,OPP029,1
+Customer Success Associate,Sample SaaS Co,job,Bengaluru,0,2027-01-24,800000,₹8 LPA sample CTC,3,20,35,0,5,6,7,OPP030,1
+Quant Research Intern,Sample Trading Firm,job,Mumbai,0,2027-01-21,150000,₹1.5L/mo sample stipend,4,20,30,0,8,10,8,OPP031,1
+Science Writing Fellowship,Sample Science Media,fellowship,Remote,1,2027-02-12,300000,₹25k/mo sample,4,20,40,0,6,9,8,OPP032,1
+Hackathon: Women in Tech,Sample Tech Community,competition,Bengaluru,0,2027-01-29,150000,₹1.5L sample prize,2,17,40,1,14,10,9,OPP033,1
+Grant Writing Freelance,Sample NGO Network,gig,Remote,1,2027-01-23,45000,₹45k sample project,3,20,50,0,4,8,6,OPP034,1
+Operations Analyst,Sample Logistics Co,job,Hyderabad,0,2027-02-03,850000,₹8.5 LPA sample CTC,3,20,35,0,6,7,6,OPP035,1
+Product Design Intern,Sample Fintech Co,job,Remote,1,2027-01-27,50000,₹50k/mo sample stipend,3,19,32,0,5,9,7,OPP036,1
+Spoken English Coach,Sample EdTech,gig,Remote,1,2027-01-15,28000,₹28k/mo sample,2,19,50,0,2,6,4,OPP037,1
+Bookkeeping for Small Shops,Sample Accounting Co,gig,Remote,1,2027-01-18,32000,₹32k/mo sample,2,19,55,0,3,6,4,OPP038,1
+Climate Innovation Challenge,Sample Climate Fund,competition,Remote,1,2027-03-01,500000,₹5L sample prize,3,18,40,0,12,10,9,OPP039,1
+Youth Summit Delegate,Sample Youth Forum,event,Delhi,0,2027-02-18,0,Funded access sample,2,18,30,0,5,7,10,OPP040,1
+"ML Engineer, Early Careers",Sample AI Co,job,Bengaluru,0,2027-02-08,1800000,₹18 LPA sample CTC,4,21,32,0,9,10,8,OPP041,1
+"Research Grant, Small Teams",Sample Science Fund,grant,Remote,1,2027-03-10,400000,₹4L sample grant,4,20,45,0,10,10,8,OPP042,1
+Podcast Host Cohort,Sample Audio Platform,gig,Remote,1,2027-02-02,40000,₹40k/mo sample,2,18,45,1,4,8,8,OPP043,1
+"Sales Associate, Remote",Sample EdTech,job,Remote,1,2027-01-20,600000,₹6 LPA sample CTC,2,19,40,0,4,5,5,OPP044,1
+Data Entry to Analyst Bridge,Sample BPO,job,Remote,1,2027-01-14,420000,₹4.2 LPA sample CTC,2,18,45,0,3,5,4,OPP045,1
+Scholarship: Rural Women,Sample Rural Trust,scholarship,Remote,1,2027-02-22,75000,₹75k sample award,1,16,35,1,4,7,6,OPP046,1
+Fellowship: Public Policy,Sample Policy Institute,fellowship,Delhi,0,2027-03-05,480000,₹40k/mo sample,3,21,35,0,9,9,10,OPP047,1
+UI Design Freelance Sprint,Sample Agency,gig,Remote,1,2027-01-25,90000,₹90k sample project,2,18,45,0,4,9,5,OPP048,1
